@@ -1,0 +1,5 @@
+Python is a popular programming language used in AI and backend development.
+DBMS stands for Database Management System.
+Operating Systems manage hardware and software resources.
+Computer Networks enable communication between devices.
+Data Structures help organize and store data efficiently.
